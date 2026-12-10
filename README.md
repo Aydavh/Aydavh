@@ -67,18 +67,147 @@
 
 </div>
 
----
-
-# 🌷 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/Aydavh/PROJECT_ONE">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Aydavh&repo=PROJECT_ONE&theme=buefy&hide_border=true&title_color=C084A8&icon_color=C084A8" />
-</a>
-<a href="https://github.com/Aydavh/PROJECT_TWO">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Aydavh&repo=PROJECT_TWO&theme=buefy&hide_border=true&title_color=C084A8&icon_color=C084A8" />
-</a>
+# 🌸 A Little World of Ayda
+
+*Small steps, beautiful ideas, endless possibilities.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🎀 My Identity
+
+<img src="https://img.shields.io/badge/Python-Developer-E8B6CE?style=for-the-badge&logo=python&logoColor=79536D"/>
+
+<br/><br/>
+
+Creating things with code, curiosity and creativity.
+
+</td>
+<td width="50%" align="center">
+
+### 💜 My Philosophy
+
+<img src="https://img.shields.io/badge/Keep-Learning-DCC8F2?style=for-the-badge&logo=bookstack&logoColor=765B99"/>
+
+<br/><br/>
+
+Learning never stops. Every line of code is progress.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🐍 Main Language
+
+<img src="https://skillicons.dev/icons?i=python&theme=light"/>
+
+<br/>
+
+Python Development
+
+</td>
+<td width="50%" align="center">
+
+### ✨ My Focus
+
+<img src="https://img.shields.io/badge/Backend-Development-F6DCE9?style=for-the-badge&logo=serverfault&logoColor=B7799D"/>
+
+<br/>
+
+Building useful applications
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 🦢 My Developer Journey
+
+</div>
+
+<table width="50%">
+<tr>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/01-FFF0F6?style=for-the-badge"/>
+
+**Explore**
+
+<br/>
+
+Discover new ideas and technologies.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/02-F4E8FF?style=for-the-badge"/>
+
+**Create**
+
+<br/>
+
+Turn knowledge into real projects.
+
+</td>
+<td width="33%" align="center">
+
+<img src="https://img.shields.io/badge/03-FAE4ED?style=for-the-badge"/>
+
+**Grow**
+
+<br/>
+
+Improve through practice and experience.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 🌷 My Creative Toolkit
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Curiosity-FFF0F6?style=flat-square&logoColor=C084A8"/>
+<img src="https://img.shields.io/badge/Creativity-F4E8FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Consistency-FAE4ED?style=flat-square"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 💌 A Note to Myself
+
+<img width="75%" src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3500&pause=1300&color=C084A8&center=true&vCenter=true&width=600&height=70&lines=Dream+big%2C+start+small.+%F0%9F%8C%B8;Write+code%2C+make+mistakes%2C+learn.+%E2%9C%A8;Your+journey+is+your+own.+%F0%9F%92%97"/>
+
+<br/><br/>
+
+*Every great developer was once a beginner.*
+
+♡ Ayda Valizadeh
 
 </div>
 
@@ -88,33 +217,9 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aydavh&show_icons=true&theme=buefy&hide_border=true&rank_icon=github&title_color=C084A8&icon_color=C084A8&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aydavh&layout=donut&theme=buefy&hide_border=true&title_color=C084A8" />
-
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Aydavh&theme=default&hide_border=true&background=FFFFFF&ring=D99CBA&fire=C084A8&currStreakLabel=C084A8&sideLabels=987D9B&dates=B6A4B5" />
-
-</div>
-
----
-
-# 🌸 Contribution Garden
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aydavh&bg_color=ffffff&color=C084A8&line=D9A5C3&point=B7799D&area=true&hide_border=true&custom_title=Ayda's%20Coding%20Journey" />
-
-</div>
-
----
-
-# 🦋 GitHub Achievements
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Aydavh&theme=flat&no-frame=true&no-bg=true&column=4&margin-w=12" />
+<img width="80%" src="https://streak-stats.demolab.com?user=Aydavh&theme=default&hide_border=true&background=FFFFFF&ring=D99CBA&fire=C084A8&currStreakLabel=C084A8" />
 
 </div>
 
